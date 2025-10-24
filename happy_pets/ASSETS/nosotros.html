@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Happy Pets - Inicio</title>
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+		rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="../Public/css/styles.css">
+</head>
+
+<body>
+	<header class="main-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<div class="logo">
+					<!-- Aquí puedes cambiar la imagen por la tuya -->
+					<img src="../Public/img/Logo.jpg.jpeg" alt="Happy Pets Logo">
+				</div>
+				<div class="brand-info">
+					<h1 class="brand-text">Happy Pets</h1>
+					<p class="slogan">Productos y Servicios para tus mascotas</p>
+				</div>
+			</div>
+			<nav class="navbar">
+				<a href="index.html">Inicio</a>
+				<a href="productos-gatos.html">Productos</a>
+				<a href="services.html">Servicios</a>
+				<a href="nosotros.html">Quiénes Somos</a>
+				<a href="./admin/index.html
+				
+				">CRUD</a>
+				<a href="#login" class="btn contact-btn">Inicio Sesión</a>
+			</nav>
+
+            <!-- CART: botón del carrito (añadido) -->
+            <button id="cart-button" class="cart-btn" aria-label="Ver carrito">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span id="cart-count" class="cart-count">0</span>
+            </button>
+
+			<button class="menu-toggle" onclick="document.body.classList.toggle('nav-open')">☰</button>
+		</div>
+	</header>
+    <body>
+    <!-- HERO NOSOTROS -->
+  <section class="hero-nosotros" id="nosotros">
+    <div class="container">
+      <div class="hero-content fade-in">
+        <h1>¿Quiénes Somos?</h1>
+        <p>Somos una empresa especializada en productos y servicios para mascotas, creando experiencias únicas que
+          fortalecen el vínculo entre las familias y sus compañeros peludos.</p>
+         <h1>¿Por qué elegirnos?</h1>
+        <p>Nosotros marcamos la diferencia. No solo vendemos productos para perros y gatos, creamos bienestar.<p>
+           Cada producto ha sido cuidadosamente seleccionado o formulado pensando en la salud, seguridad y felicidad de tu mascota.</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PRINCIPAL -->
+  <section class="about-section">
+    <div class="container">
+      <!-- Objetivo: de lado a lado -->
+      <div class="about-card about-card-full objetivo-card">
+        <div>
+          <h2 class="card-title">Objetivo</h2>
+          <p class="card-text">Crear mascotas más sanas y felices a través de productos seguros, servicios profesionales
+            y una atención especializada. Ofrecemos venta de productos premium, servicios de aseo y consultas
+            preventivas para el bienestar completo.</p>
+        </div>
+      </div>
+      <!-- Misión y Visión: dos columnas -->
+      <div class="about-grid about-grid-bottom">
+        <div class="about-card mision-card">
+          <h2 class="card-title">Misión</h2>
+          <p class="card-text">Mejorar la vida de las mascotas y sus familias mediante productos de calidad excepcional
+            y servicios profesionales, brindando atención afectuosa y personalizada que garantice el bienestar y la
+            felicidad de cada animal.</p>
+        </div>
+        <div class="about-card vision-card">
+          <h2 class="card-title">Visión</h2>
+          <p class="card-text">Ser la referencia líder en el cuidado integral de mascotas, reconocida por ofrecer
+            productos de excelencia que inspiren confianza y por brindar un servicio personalizado que satisfaga a
+            nuestros clientes en todo momento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALORES -->
+  <section class="valores-section">
+    <div class="container">
+      <h2 class="section-title">Nuestros Valores</h2>
+      <div class="valores-grid">
+        <div class="valor-card">
+          <div class="valor-icon">❤️</div>
+          <h3 class="valor-title">Amor por los Animales</h3>
+          <p class="valor-text">Cada decisión que tomamos está motivada por nuestro profundo amor y respeto hacia todos
+            los animales.</p>
+        </div>
+
+        <div class="valor-card">
+          <div class="valor-icon">🏆</div>
+          <h3 class="valor-title">Calidad Premium</h3>
+          <p class="valor-text">Seleccionamos cuidadosamente cada producto para garantizar la más alta calidad para
+            nuestros clientes peludos.</p>
+        </div>
+
+        <div class="valor-card">
+          <div class="valor-icon">🤝</div>
+          <h3 class="valor-title">Compromiso</h3>
+          <p class="valor-text">Estamos comprometidos con el bienestar de cada mascota y la satisfacción de cada familia
+            que confía en nosotros.</p>
+        </div>
+
+        <div class="valor-card">
+          <div class="valor-icon">🌟</div>
+          <h3 class="valor-title">Innovación</h3>
+          <p class="valor-text">Constantemente buscamos nuevas formas de mejorar la experiencia y el cuidado de las
+            mascotas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer" id="contacto">
+    <div class="container container-footer">
+      <div class="menu-footer">
+        <div class="logo-1">
+          <img src="../Public/img/WhatsApp Image 2025-09-16 at 7.23.51 PM.jpeg" alt="Happy Pets Logo">
+        </div>
+        <div class="contact-info">
+          <p class="title-footer">Información de Contacto</p>
+          <ul>
+            <li>Dirección: Veracruz Manzana 10</li>
+            <li>Teléfono: 3234339389</li>
+            <li>Email: Happypets@support.com</li>
+          </ul>
+          <div class="social-icons">
+            <span class="facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </span>
+            <span class="twitter">
+              <i class="fa-brands fa-twitter"></i>
+            </span>
+            <span class="youtube">
+              <i class="fa-brands fa-youtube"></i>
+            </span>
+            <span class="pinterest">
+              <i class="fa-brands fa-pinterest-p"></i>
+            </span>
+            <span class="instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </span>
+          </div>
+        </div>
+        <div class="information">
+          <p class="title-footer">Información</p>
+          <ul>
+            <li><a href="#nosotros">Acerca de Nosotros</a></li>
+            <li><a href="#privacidad">Políticas de Privacidad</a></li>
+            <li><a href="#terminos">Términos y condiciones</a></li>
+            <li><a href="#contacto">Contáctanos</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</body>
+</html>
